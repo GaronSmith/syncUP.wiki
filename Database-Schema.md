@@ -26,6 +26,9 @@
 | group_id | integer | foreign key, not null |
 #### ASSOCIATIONS
 
+user_id *belongs to* Users table.
+group_id is a foreign key to Groups table
+
 ## Groups
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
@@ -71,9 +74,17 @@
 | updated_at | datetime | not null |
 #### ASSOCIATIONS
 
-
-## PLACEHOLDER
+## Tags
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| title | varchar(30) | not null, indexed |
+| name | varchar(30) | not null, indexed |
+#### ASSOCIATIONS
+
+## EventTags
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| tag_id | integer | not null, foreign key |
+| event_id | integer | not null, foreign key |
+#### ASSOCIATIONS
