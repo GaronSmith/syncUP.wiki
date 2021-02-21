@@ -22,6 +22,7 @@
 * An event can be created by a member of a group.
 * The group owner and the event owner can both edit/delete the event.
 * An event has tags for filtering search results.
+* Events show the attending participants on the page.
 
 ### 5. Profile
 * A registered user can see their basic profile information. (Name, Email, Location, Picture.)
@@ -45,5 +46,11 @@
 ***
 
 ## Stretch Goals
-### 1. PLACEHOLDER
-### 2. PLACEHOLDER
+### 1. Map API
+* We would like to incorporate some kind of map API into the project. Googlemaps or Openlayers likely. 
+  * This would be used to zero in on location for events, with 'x-miles' search results.
+### 2. Oauth
+* We would like to incorporate OAuth into the project, as an alternate way to log in. 
+  * Google, Discord, Facebook, etc...
+### 3. Message Boards
+* We would like to incorporate message boards on both the Group's page, and the Event's pages. 
