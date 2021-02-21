@@ -11,14 +11,14 @@
 | email | varchar(50) | not null, indexed, unique |
 | first_name | varchar(50) | not null |
 | last_name | varchar(50) | not null |
-| image_url | varchar(100) |  |
-| location | varchar(200) |  |
-| hashedPassword | string | not null |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
+| image_url | text |  |
+| location | text |  |
+| hashed_password | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 * ASSOCIATION
 
-## Group Members
+## GroupMembers
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
@@ -26,11 +26,18 @@
 | group_id| integer | foreign key, not null |
 *ASSOCIATION
 
-## PLACEHOLDER
+## Groups
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| title | varchar(30) | not null, indexed |
+| owner_id | integer | not null, foreign key|
+| name | varchar(50) | not null, unique|
+| description | text | |
+| location | text | |
+| image_url | text | |
+| is_private | boolean | default=false |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ## PLACEHOLDER
 | Column Name | Data Type | Details |
