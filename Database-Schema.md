@@ -24,7 +24,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | foreign key, not null |
 | group_id | integer | foreign key, not null |
-### ASSOCIATIONS
+#### ASSOCIATIONS
 
 ## Groups
 | Column Name | Data Type | Details |
@@ -38,13 +38,39 @@
 | is_private | boolean | default=false |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-### ASSOCIATIONS
+#### ASSOCIATIONS
 
-## PLACEHOLDER
+## GroupQueue
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| title | varchar(30) | not null, indexed |
+| user_id | integer | foreign key, not null |
+| group_id | integer | foreign key, not null |
+#### ASSOCIATIONS 
+
+## EventsRSVPs
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| user_id | integer | foreign key, not null |
+| event_id | integer | foreign key, not null |
+#### ASSOCIATIONS
+
+## Events
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| owner_id | integer | foreign key, not null |
+| group_id | integer | foreign key, not null |
+| details | text | |
+| location | text | |
+| date | datetime | |
+| capacity | int | not null |
+| image_url | text | |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+#### ASSOCIATIONS
+
 
 ## PLACEHOLDER
 | Column Name | Data Type | Details |
