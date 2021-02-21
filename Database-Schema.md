@@ -43,6 +43,8 @@
 | updated_at | datetime | not null |
 #### ASSOCIATIONS
 
+* `owner_id` belongs to `Users` table
+
 ## GroupQueue
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
@@ -51,6 +53,9 @@
 | group_id | integer | foreign key, not null |
 #### ASSOCIATIONS 
 
+* `user_id` belongs to `Users` table
+* `group_id` belongs to `Groups` table
+
 ## EventsRSVPs
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
@@ -58,6 +63,9 @@
 | user_id | integer | foreign key, not null |
 | event_id | integer | foreign key, not null |
 #### ASSOCIATIONS
+
+* `user_id` belongs to `Users` table
+* `event_id` belongs to `Events` table
 
 ## Events
 | Column Name | Data Type | Details |
@@ -73,6 +81,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 #### ASSOCIATIONS
+
 
 ## Tags
 | Column Name | Data Type | Details |
