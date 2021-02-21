@@ -26,8 +26,8 @@
 | group_id | integer | foreign key, not null |
 #### ASSOCIATIONS
 
-user_id *belongs to* Users table.
-group_id is a foreign key to Groups table
+_user_id_ **belongs to** _Users _ table
+_group_id _ **belongs to** __Groups__ table
 
 ## Groups
 | Column Name | Data Type | Details |
