@@ -8,8 +8,8 @@
 * Users can sign in to existing account
 * Users can log out
 * Application features only accessible to logged in users
-* --Logged in users can join public groups.
-* --Logged in users can request to join private groups.
+  * Logged in users can join public groups.
+  * Logged in users can request to join private groups.
 * Application pre-populated with a demo user account
 
 ### 3. Groups
