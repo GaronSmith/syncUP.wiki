@@ -8,27 +8,38 @@
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| username | varchar(30) | not null, indexed, unique |
 | email | varchar(50) | not null, indexed, unique |
-| firstName | varchar(50) | not null |
-| lastName | varchar(50) | not null |
-| websiteUrl | varchar(100) |  |
-| avatarUrl | varchar(100) |  |
+| first_name | varchar(50) | not null |
+| last_name | varchar(50) | not null |
+| image_url | varchar(100) |  |
+| location | varchar(200) |  |
 | hashedPassword | string | not null |
 | createdAt | datetime 	| not null |
 | updatedAt | datetime 	| not null |
 * ASSOCIATION
+
+## Group Members
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| user_id| integer | foreign key, not null |
+| group_id| integer | foreign key, not null |
+*ASSOCIATION
 
 ## PLACEHOLDER
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
 | title | varchar(30) | not null, indexed |
-| createdAt | datetime 	| not null |
-| updatedAt | datetime 	| not null |
 
+## PLACEHOLDER
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| title | varchar(30) | not null, indexed |
 
-***
-
-# Stretch Goal Tables
-* PLACEHOLDER
+## PLACEHOLDER
+| Column Name | Data Type | Details |
+| ----------- | ----------- |  ----------- |
+| id | integer | not null, primary key |
+| title | varchar(30) | not null, indexed |
