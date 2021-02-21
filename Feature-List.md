@@ -8,6 +8,8 @@
 * Users can sign in to existing account
 * Users can log out
 * Application features only accessible to logged in users
+* * Logged in users can join public groups.
+* * Logged in users can request to join private groups.
 * Application pre-populated with a demo user account
 
 ### 3. Groups
@@ -21,11 +23,15 @@
 * The group owner and the event owner can both edit/delete the event.
 * An event has tags for filtering search results.
 
-### 5. PLACEHOLDER
-* 
+### 5. Profile
+* A registered user can see their basic profile information. (Name, Email, Location, Picture.)
+* A registered user can see all of the groups that they own, and administrate them.
+* A registered user can see all of the events that they own, and moderate them.
+* A registered user can see all of the events and groups that they are a part of, and leave them. 
 
 ### 6. Search
 * A user can filter results of an event based on the name of the event and tags.
+* When creating an event, a user can add tags to the event to help narrow down searches.
 
 ### 7. Production README
 * Brief explanation of what the app is and does
