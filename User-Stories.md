@@ -30,5 +30,7 @@ As a logged-in user, I want to have a profile page, so I and other can view info
   * First name, last name, image, location, groups, and events.
 * Are user profiles public and visible to anyone?
   * User profiles are visible to logged-in users only.
-* What is the interactivity of user profiles.
+* What is the interactivity of user profiles?
   * A user can make changes to his/her profile by clicking an edit button. Fields that can be changed include names, image, and location. The rendered groups and events have links that take the user to those pages.
+* What routes should we use for user profiles?
+  * The following format: 'user/:id'
