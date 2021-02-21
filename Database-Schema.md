@@ -82,6 +82,8 @@
 | updated_at | datetime | not null |
 #### ASSOCIATIONS
 
+* `owner_id` belongs to `Users` table
+* `group_id` belongs to `Groups` table
 
 ## Tags
 | Column Name | Data Type | Details |
@@ -97,3 +99,6 @@
 | tag_id | integer | not null, foreign key |
 | event_id | integer | not null, foreign key |
 #### ASSOCIATIONS
+
+* `tag_id` belongs to `Tags` table
+* `event_id` belongs to `Events` table
