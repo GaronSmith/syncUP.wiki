@@ -16,15 +16,15 @@
 | hashed_password | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* ASSOCIATION
+### ASSOCIATIONS
 
 ## GroupMembers
 | Column Name | Data Type | Details |
 | ----------- | ----------- |  ----------- |
 | id | integer | not null, primary key |
-| user_id| integer | foreign key, not null |
-| group_id| integer | foreign key, not null |
-*ASSOCIATION
+| user_id | integer | foreign key, not null |
+| group_id | integer | foreign key, not null |
+### ASSOCIATIONS
 
 ## Groups
 | Column Name | Data Type | Details |
@@ -38,6 +38,7 @@
 | is_private | boolean | default=false |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+### ASSOCIATIONS
 
 ## PLACEHOLDER
 | Column Name | Data Type | Details |
