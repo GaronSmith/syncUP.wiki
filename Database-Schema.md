@@ -26,8 +26,8 @@
 | group_id | integer | foreign key, not null |
 #### ASSOCIATIONS
 
-_user_id_ **belongs to** _Users _ table
-_group_id _ **belongs to** __Groups__ table
+* _user_id_ **belongs to** _Users _ table
+* _group_id _ **belongs to** _Groups_ table
 
 ## Groups
 | Column Name | Data Type | Details |
