@@ -1,4 +1,4 @@
-![](https://drive.google.com/uc?export=view&id=1rcIRazB3X5ChG4Ip3BYUTugtvMRZT5K2)
+![](https://i.gyazo.com/951ef465655aa84c1028819688d57ee6.png)
 
 ***
 
