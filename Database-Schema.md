@@ -16,7 +16,7 @@
 | hashed_password | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-### ASSOCIATIONS
+#### ASSOCIATIONS
 
 ## GroupMembers
 | Column Name | Data Type | Details |
