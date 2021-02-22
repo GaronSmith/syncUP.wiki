@@ -1,4 +1,4 @@
-.# Users
+# Users
     1. Login
         POST/session
     2. Signup
@@ -24,14 +24,28 @@
 
 
 
-Events
+# Events
 
     1. Retrieve host
         GET /api/events/:id/host
     2. Retrieve RSVP's
         GET /api/events/:id/rsvp
-    3. Add recipe to cookbook
-       post request
-       /api/cookbook/:cookbookdid/recipes/:recipeid
+    3. RSVP to event
+       POST /api/cookbook/events/:id
+
+# Login
+
+    1. Login existing user 
+        POST /users/login
+  
+
+# Signup
+
+    1. Signs up new user
+        POST /users/signup
+
+
+
+
 
 
