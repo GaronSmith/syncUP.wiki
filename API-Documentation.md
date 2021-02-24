@@ -26,12 +26,12 @@
 
 # Events
 
-    1. Retrieve host
-        GET /api/events/:id/host
-    2. Retrieve RSVP's
-        GET /api/events/:id/rsvp
+    1. Retrieve event information
+        GET /api/event/:id
+    2. Create event
+        POST /api/event/
     3. RSVP to event
-       POST /api/cookbook/events/:id
+        POST /api/events/:id
 
 # Login
 
