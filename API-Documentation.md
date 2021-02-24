@@ -29,7 +29,7 @@
     1. Retrieve single event information
         GET /api/events/:id
     2. Retrieve multiple event information
-        POST /api/events/new
+        POST /api/events
     3. Create event
         POST /api/events/new
     4. RSVP to event
