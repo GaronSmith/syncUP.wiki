@@ -26,11 +26,13 @@
 
 # Events
 
-    1. Retrieve event information
-        GET /api/event/:id
-    2. Create event
-        POST /api/event/
-    3. RSVP to event
+    1. Retrieve single event information
+        GET /api/events/:id
+    2. Retrieve multiple event information
+        POST /api/events/new
+    3. Create event
+        POST /api/events/new
+    4. RSVP to event
         POST /api/events/:id
 
 # Login
